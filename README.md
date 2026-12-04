@@ -57,7 +57,7 @@ The shared matchers (`exit_status`/`stdout`/`stderr`) and `timeout` stay on core
   `transcode.go`, `mjpeg.go`, `schema/transcode.cue` (the self-contained
   `#TranscodeInput`), `params/cue_types_gen.go`, and `cmd/serve/main.go`.
 - `charly.yml` — the root project manifest (`discover: candy`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
