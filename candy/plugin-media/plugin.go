@@ -46,7 +46,8 @@ func NewProvider() pb.ProviderServer { return &provider{} }
 // `transcode: {to: mp4}`), mirrored in the candy manifest's plugin.primary map so
 // the byte-gated prescan knows it BEFORE the provider connects.
 func NewMeta() pb.PluginMetaServer {
-	return sdk.NewMeta("2026.248.1230",
+	return sdk.NewMeta(
 		[]sdk.ProvidedCapability{{Class: "verb", Word: "transcode", InputDef: "#TranscodeInput", Primary: "to"}},
-		schemaFS)
+		schemaFS,
+	)
 }
